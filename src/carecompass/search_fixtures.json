@@ -1,0 +1,426 @@
+{
+  "captured_at": "2026-08-27T03:50:38+00:00",
+  "note": "Offline snapshot of MedlinePlus and PubMed. Used only when a live lookup and the local cache both fail; answers served from it are labelled 'fixture'.",
+  "topics": {
+    "chronic kidney disease": {
+      "medline": {
+        "source": "MedlinePlus",
+        "term": "chronic kidney disease",
+        "results": [
+          {
+            "title": "Chronic Kidney Disease",
+            "url": "https://medlineplus.gov/chronickidneydisease.html",
+            "organization": "National Library of Medicine",
+            "also_called": "CKD",
+            "summary": "You have two kidneys, each about the size of your fist. Their main job is to filter your blood. They remove wastes and extra water, which become urine. They also keep the body's chemicals balanced, help control blood pressure, and make hormones. Chronic kidney disease (CKD) means that your kidneys are damaged and can't filter blood as they should. This damage can cause wastes to build up in your body. It can also cause other problems that can harm your health. Diabetes and high blood pressure are the most common causes of CKD. The kidney damage occurs slowly over many years. Many people don't have any symptoms until their kidney disease is very advanced. Blood and urine tests are the only way to know if you have kidney disease. Treatments cannot cure kidney disease, but they may slow kidney disease. They include medicines to lower blood pressure, control blood sugar, and lower cholesterol. CKD may still get worse over time. Sometimes it can lead to kidney failure. If your kidneys fail, you will need dialysis or a kidney transplantation. You can take steps to keep your kidneys healthier longer: Choose foods with less salt (sodium) Control your blood pressure; your health care provider can tell you what your blood pressure should be Keep your blood sugar in the target range, if you have diabetes Limit the amount of alcohol you drink Choose foods that are healthy for your heart: fruits, vegetables, whole grains, and low-fat dairy foods Lose weight if you are overweight Be physically active Don't smoke NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+          },
+          {
+            "title": "Kidney Diseases",
+            "url": "https://medlineplus.gov/kidneydiseases.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Renal Diseases",
+            "summary": "You have two kidneys, each about the size of your fist. They are near the middle of your back, just below the rib cage. Inside each kidney there are about a million tiny structures called nephrons. They filter your blood. They remove wastes and extra water, which become urine. The urine flows through tubes called ureters. It goes to your bladder, which stores the urine until you go to the bathroom. Most kidney diseases attack the nephrons. This damage may leave kidneys unable to remove wastes. Causes can include genetic problems, injuries, or medicines. You have a higher risk of kidney disease if you have diabetes, high blood pressure, or a close family member with kidney disease. Chronic kidney disease damages the nephrons slowly over several years. Other kidney problems include: Cancer Cysts Stones Infections Your doctor can do blood and urine tests to check if you have kidney disease. If your kidneys fail, you will need dialysis or a kidney transplant. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+          },
+          {
+            "title": "Kidney Failure",
+            "url": "https://medlineplus.gov/kidneyfailure.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Renal Failure",
+            "summary": "Healthy kidneys clean your blood by removing excess fluid, minerals, and wastes. They also make hormones that keep your bones strong and your blood healthy. But if the kidneys are damaged, they don't work properly. Harmful wastes can build up in your body. Your blood pressure may rise. Your body may retain excess fluid and not make enough red blood cells. This is called kidney failure. If your kidneys fail, you need treatment to replace the work they normally do. The treatment options are dialysis or a kidney transplant. Each treatment has benefits and drawbacks. No matter which treatment you choose, you'll need to make some changes in your life, including how you eat and plan your activities. But with the help of health care providers, family, and friends, most people with kidney failure can lead full and active lives. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+          }
+        ],
+        "total": 79,
+        "error": null
+      },
+      "pubmed": {
+        "source": "PubMed",
+        "term": "chronic kidney disease treatment",
+        "results": [
+          {
+            "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease.",
+            "journal": "Kidney Int",
+            "date": "2024 Apr",
+            "pmid": "38490803",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38490803/"
+          },
+          {
+            "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases.",
+            "journal": "Kidney Int",
+            "date": "2021 Oct",
+            "pmid": "34556256",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34556256/"
+          },
+          {
+            "title": "Chronic kidney disease.",
+            "journal": "Lancet",
+            "date": "2026 Jan 3",
+            "pmid": "41314225",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41314225/"
+          }
+        ],
+        "total": 9053,
+        "error": null
+      }
+    },
+    "essential hypertension": {
+      "medline": {
+        "source": "MedlinePlus",
+        "term": "essential hypertension",
+        "results": [
+          {
+            "title": "High Blood Pressure",
+            "url": "https://medlineplus.gov/highbloodpressure.html",
+            "organization": "National Library of Medicine",
+            "also_called": "HTN",
+            "summary": "What is blood pressure? Blood pressure is the force of your blood pushing against the walls of your arteries. Each time your heart beats, it pumps blood into the arteries. Your blood pressure is highest when your heart beats, pumping the blood. This is called systolic pressure. When your heart is at rest, between beats, your blood pressure falls. This is called diastolic pressure. Your blood pressure reading uses these two numbers. Usually the systolic number comes before or above the diastolic number. For example, 120/80 means a systolic of 120 and a diastolic of 80. How is high blood pressure diagnosed? High blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis. Blood Pressure CategorySystolic Blood PressureDiastolic Blood PressureNormalLess than 120andLess than 80Elevated120 - 129andLess than 80High Blood Pressure Stage 1130 - 139or80 - 89High Blood Pressure Stage 2140 or higheror90 or higherHypertensive Crisis (dangerously high blood pressure - seek medical care right away)Higher than 180andHigher than 120 For children and teens, the health care provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex. What are the different types of high blood pressure? There are two main types of high blood pressure: Primary, or essential, high blood pressure. This is the most common type of high blood pressure. For most people who get this kind of blood pressure, it develops over time as you get older. Secondary high blood pressure. This is caused by another medical condition or use of certain medicines. It usually gets better after you treat that condition or stop taking the medicines that are causing it. Why do I need to worry about high blood pressure? When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack, stroke, heart failure, and kidney failure. What are the treatments for high blood pressure? Treatments for high blood pressure include heart-healthy lifestyle changes and medicines. You will work with your provider to come up with a treatment plan. It may include only the lifestyle changes. These changes, such as heart-healthy eating and exercise, can be very effective. But sometimes the changes do not control or lower your high blood pressure. Then you may need to take medicine. There are different types of blood pressure medicines. Some people need to take more than one type. If your high blood pressure is caused by another medical condition or medicine, treating that condition or stopping the medicine may lower your blood pressure. NIH: National Heart, Lung, and Blood Institute"
+          },
+          {
+            "title": "How to Prevent High Blood Pressure",
+            "url": "https://medlineplus.gov/howtopreventhighbloodpressure.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Lowering high blood pressure",
+            "summary": "Around half of American adults have high blood pressure (hypertension). Many of those people don't know they have it because there are usually no warning signs. This can be dangerous, because high blood pressure can lead to life-threatening conditions like heart attack or stroke. The good news is that you can often prevent or treat high blood pressure. Early diagnosis and heart-healthy lifestyle changes can keep high blood pressure from seriously damaging your health. What is blood pressure? Each time your heart beats, it pumps blood into your arteries (the blood vessels that carry blood from your heart to the tissues and organs in your body). Blood pressure is the force of your blood pushing against the walls of your arteries. Blood pressure is measured as two numbers: Systolic pressure (the first and higher number) measures pressure inside your arteries when your heart beats Diastolic pressure (the second and lower number) measures the pressure inside your arteries when your heart rests between beats As an example, a blood pressure reading of 120/80 means a systolic of 120 and a diastolic of 80. How is high blood pressure diagnosed? High blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis: Blood Pressure CategorySystolic Blood PressureDiastolic Blood PressureNormalLess than 120andLess than 80Elevated120 - 129andLess than 80High Blood Pressure Stage 1130 - 139or80 - 89High Blood Pressure Stage 2140 or higheror90 or higherHypertensive Crisis (dangerously high blood pressure - seek medical care right away)Higher than 180andHigher than 120 For children and teens, the provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex. Who is more likely to develop high blood pressure? Anyone can develop high blood pressure, but there are certain factors that can increase your risk: Age. Blood pressure tends to rise with age. Race/Ethnicity. High blood pressure is more common in Black adults. They also tend to have higher average blood pressure numbers and get high blood pressure earlier in life. Sex. Men are more likely than women to develop high blood pressure throughout middle age. But in older adults, women are more likely than men to develop high blood pressure. Lifestyle. Certain lifestyle habits can raise your risk for high blood pressure, such as eating too much sodium (salt) or not enough potassium, lack of exercise, drinking too much alcohol, and smoking. Family history and genetics. High blood pressure often runs in families. Many genes are linked to small increases in high blood pressure risk. Social and economic factors: Research shows that factors such as income, education level, where you live, and the type of job you have may raise your risk of high blood pressure. For example, working early or late shifts can raise your risk. Experiencing discrimination and poverty has been linked to high blood pressure. Also, some research has shown that trauma in childhood may raise the risk of high blood pressure. Certain medicines. Some medicines can raise your blood pressure, including: Certain antidepressants Decongestants (medicines to relieve a stuffy nose) Hormonal birth control pills Non-steroidal anti-inflammatory drugs (NSAIDs), which are a type of pain reliever Having certain other medical conditions, such as: Some tumors Chronic kidney disease Diabetes Metabolic syndrome Overweight and obesity Sleep apnea Thyroid problems How can I prevent high blood pressure? You can help prevent high blood pressure by having a healthy lifestyle. This means: Eating a healthy diet. To help manage your blood pressure, you should limit the amount of sodium (salt) that you eat and increase the amount of potassium in your diet. It is also important to eat foods that are lower in fat, as well as plenty of fruits, vegetables, and whole grains. The DASH eating plan is an example of an eating plan that can help you to lower your blood pressure. Getting regular physical activity. Regular physical activity can help you maintain a healthy weight and lower your blood pressure. Being at a healthy weight. Being overweight or having obesity increases your risk for high blood pressure. Maintaining a healthy weight can help you control high blood pressure and reduce your risk for other health problems. Limiting alcohol. Drinking too much alcohol can raise your blood pressure. It also adds extra calories, which may cause weight gain. Not smoking. Cigarette smoking raises your blood pressure and puts you at higher risk for heart attack and stroke. If you do not smoke, don't start. If you do smoke, talk to yourprovider for help in finding the best way for you to quit. Managing stress. Learning how to relax and manage stress can improve your emotional and physical health and lower high blood pressure. Stress management techniques include exercising, listening to music, focusing on something calm or peaceful, and meditating. Getting enough high-quality sleep. If you already have high blood pressure, it is important to prevent it from getting worse or causing complications. You need to get regular medical care and follow your treatment plan. Your plan will include healthy lifestyle habit recommendations and possibly medicines. NIH: National Heart, Lung, and Blood Institute"
+          },
+          {
+            "title": "Blood Pressure Medicines",
+            "url": "https://medlineplus.gov/bloodpressuremedicines.html",
+            "organization": "National Library of Medicine",
+            "also_called": "High Blood Pressure Medicines",
+            "summary": "What is high blood pressure? High blood pressure, also called hypertension, is when blood puts too much pressure against the walls of your arteries. Almost half of American adults have high blood pressure, usually with no symptoms. But it can cause serious problems such as stroke, heart failure, heart attack, and kidney disease. What lifestyle changes can help lower high blood pressure? Healthy lifestyle changes can help reduce high blood pressure: Losing weight Being physically active Managing stress Reducing sodium in your diet Avoiding alcohol, tobacco, and illegal drugs Getting enough sleep What if lifestyle changes alone cannot lower blood pressure? Sometimes lifestyle changes alone cannot control or lower your high blood pressure. In that case, your health care provider may prescribe blood pressure medicines. How do blood pressure medicines work? The most commonly used blood pressure medicines work in different ways to lower blood pressure: Angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs) keep your blood vessels from narrowing as much and allows blood to move through them with less pressure. Beta blockers help your heart beat slower and with less force. This means that your heart pumps less blood through your blood vessels. Beta blockers are typically used only as a backup option or if you also have certain other conditions. Calcium channel blockers prevent calcium from entering the muscle cells of your heart and blood vessels. This allows the blood vessels to relax. Diuretics remove extra water and sodium (salt) from your body. This lowers the amount of fluid in your blood. Diuretics are often used with other high blood pressure medicines, sometimes in one combined pill. Often, two or more medicines work better than one. If these medicines do not lower your blood pressure enough, your provider may suggest that you take another type of blood pressure medicine. While taking the medicines, it is still important to keep up with your healthy lifestyle changes. Doing both helps keep blood pressure lower than lifestyle changes or medicines alone. NIH: National Heart, Lung, and Blood Institute"
+          }
+        ],
+        "total": 87,
+        "error": null
+      },
+      "pubmed": {
+        "source": "PubMed",
+        "term": "essential hypertension treatment",
+        "results": [
+          {
+            "title": "Nutrition in Kidney Disease: Core Curriculum 2022.",
+            "journal": "Am J Kidney Dis",
+            "date": "2022 Mar",
+            "pmid": "34862042",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34862042/"
+          },
+          {
+            "title": "Hypertension in chronic kidney disease-treatment standard 2023.",
+            "journal": "Nephrol Dial Transplant",
+            "date": "2023 Nov 30",
+            "pmid": "37355779",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37355779/"
+          },
+          {
+            "title": "Essential Thrombocythemia: A Review.",
+            "journal": "JAMA",
+            "date": "2025 Feb 25",
+            "pmid": "39869325",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39869325/"
+          }
+        ],
+        "total": 1475,
+        "error": null
+      }
+    },
+    "type 2 diabetes": {
+      "medline": {
+        "source": "MedlinePlus",
+        "term": "type 2 diabetes",
+        "results": [
+          {
+            "title": "Diabetes Type 2",
+            "url": "https://medlineplus.gov/diabetestype2.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Type 2 Diabetes",
+            "summary": "What is type 2 diabetes? Type 2 diabetes is a disease in which your blood glucose, or blood sugar, levels are too high. Glucose is your main source of energy. It comes from the foods you eat. A hormone called insulin helps the glucose get into your cells to give them energy. If you have diabetes, your body doesn't make enough insulin or doesn't use insulin well. The glucose then stays in your blood and not enough goes into your cells. Over time, having too much glucose in your blood can cause health problems. But you can take steps to manage your diabetes and try to prevent these health problems. What causes type 2 diabetes? Type 2 diabetes may be caused by a combination of factors: Being overweight or having obesity Not being physically active Genetics and family history Type 2 diabetes usually starts with insulin resistance. This is a condition in which your cells don't respond normally to insulin. As a result, your body needs more insulin to help the glucose enter your cells. At first, your body makes more insulin to try to get cells to respond. But over time, your body can't make enough insulin, and your blood glucose levels rise. Who is at risk for type 2 diabetes? You are at higher risk of developing type 2 diabetes if you: Are over age 45. Children, teenagers, and younger adults can get type 2 diabetes, but it is more common in middle-aged and older people. Have prediabetes, which means that your blood glucose is high for you but not high enough to be called diabetes Had diabetes in pregnancy or gave birth to a baby weighing 9 pounds or more. Have a family history of diabetes Are overweight or have obesity Are Black or African American, Hispanic/Latino, American Indian, Asian American, or Pacific Islander Are not physically active Have other conditions such as high blood pressure, heart disease, stroke, polycystic ovary syndrome (PCOS), or depression Have low HDL (good) cholesterol and high triglycerides Have acanthosis nigricans - dark, thick, and velvety skin around your neck or armpits What are the symptoms of type 2 diabetes? Many people with type 2 diabetes have no symptoms at all. If you do have them, the symptoms develop slowly over several years. They might be so mild that you do not notice them. The symptoms can include: Increased thirst and urination Increased hunger Feeling tired Blurred vision Numbness or tingling in the feet or hands Sores that do not heal Unexplained weight loss How is type 2 diabetes diagnosed? Your provider will use blood tests to diagnose type 2 diabetes. The blood tests include: A1C test, which measures your average blood glucose level over the past 3 months. Fasting plasma glucose (FPG) test, which measures your current blood glucose level. You need to fast (not eat or drink anything except water) for at least 8 hours before the test. Random plasma glucose (RPG) test, which measures your current blood glucose level. This test is used when you have diabetes symptoms and the provider does not want to wait for you to fast before having the test. What are the treatments for type 2 diabetes? Treatment for type 2 diabetes involves managing your blood glucose levels. Many people are able to do this by living a healthy lifestyle. Some people may also need to take medicine: A healthy lifestyle includes following a healthy eating plan and getting regular physical activity. You need to learn how to balance what you eat and drink with physical activity and diabetes medicine, if you take any. Medicines for diabetes include oral medicines, insulin, and other injectable medicines. Over time, some people will need to take more than one type of medicine to control their diabetes. You will need to check your blood glucose regularly. Your provider will tell you how often you need to do it. It's also important to keep your blood pressure and cholesterol levels close to the targets your provider sets for you. Make sure to get your screening tests regularly. Can type 2 diabetes be prevented? You can take steps to help prevent or delay type 2 diabetes by losing weight if you are overweight, eating fewer calories, and being more physically active. If you have a condition which raises your risk for type 2 diabetes, managing that condition may lower your risk of getting type 2 diabetes. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+          },
+          {
+            "title": "Diabetes Type 1",
+            "url": "https://medlineplus.gov/diabetestype1.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Type I diabetes",
+            "summary": "What is type 1 diabetes? Diabetes means your blood glucose, also called blood sugar, is too high. With type 1 diabetes, your body makes little or no insulin. Insulin is a hormone from your pancreas that helps glucose move from your body into your cells, where it is used for energy. Your body can make glucose, but it also comes from the food you eat. Without insulin, too much glucose stays in your blood. Over time, high blood glucose can lead to serious problems with your heart, eyes, kidneys, nerves, gums, and teeth. If your blood glucose gets very high, you can develop diabetic ketoacidosis (DKA). It happens when your body doesn't have enough insulin to allow glucose into your cells. Instead, your liver breaks down fat for energy, which produces ketones. When ketones build up too quickly, they can reach dangerous levels. DKA is a life-threatening emergency. What causes type 1 diabetes? Type 1 diabetes is an autoimmune disease. Your immune system mistakenly attacks the cells in your pancreas that make insulin. Researchers don't yet know exactly why this happens. Genes and environmental factors may play a role in triggering the disease. Who is more likely to develop type 1 diabetes? Type 1 diabetes often begins in children and young adults, but it can appear at any age. Having a parent or sibling with type 1 diabetes may increase your chance of developing it. What are the symptoms of type 1 diabetes? Symptoms often start quickly, especially in children. In adults, they may develop more slowly. Symptoms may include: Feeling very thirsty Feeling very hungry Urinating (peeing) more often, including at night Having fatigue Having blurry vision Losing feeling in your feet, or having tingling in your feet or hands Having sores that don't heal Losing weight without trying How is type 1 diabetes diagnosed? Blood tests that measure your blood glucose level can show whether it is higher than normal for you. What are the treatments for type 1 diabetes? Type 1 diabetes is a chronic (long-term) condition. You will need daily insulin, either through injections or an insulin pump. Some people also take another diabetes medicine that works with insulin. Ask your health care provider about the best way to check your blood glucose level and how often you should check it. Can type 1 diabetes be prevented? Type 1 diabetes can't be prevented. But you may be able to prevent or delay health problems related to diabetes by: Managing your blood glucose level with finger prick tests or a continuous glucose monitor (CGM) Making healthy food choices Getting regular exercise A blood test called the A1C can show how well you are managing your diabetes over time. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+          },
+          {
+            "title": "Diabetes in Children and Teens",
+            "url": "https://medlineplus.gov/diabetesinchildrenandteens.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Teens and Diabetes",
+            "summary": "Until recently, the common type of diabetes in children and teens was type 1. It was called juvenile diabetes. With Type 1 diabetes, the pancreas does not make insulin. Insulin is a hormone that helps glucose,or sugar, get into your cells to give them energy. Without insulin, too much sugar stays in the blood. Now younger people are also getting type 2 diabetes. Type 2 diabetes used to be called adult-onset diabetes. But now it is becoming more common in children and teens, due to more obesity. With Type 2 diabetes, the body does not make or use insulin well. Children have a higher risk of type 2 diabetes if they are overweight or have obesity, have a family history of diabetes, or are not active. Children who are African American, Hispanic, Native American/Alaska Native, Asian American, or Pacific Islander also have a higher risk. To lower the risk of type 2 diabetes in children: Have them maintain a healthy weight Be sure they are physically active Have them eat smaller portions of healthy foods Limit time with the TV, computer, and video Children and teens with type 1 diabetes may need to take insulin. Type 2 diabetes may be controlled with diet and exercise. If not, patients will need to take oral diabetes medicines or insulin. A blood test called the A1C can check on how you are managing your diabetes."
+          }
+        ],
+        "total": 90,
+        "error": null
+      },
+      "pubmed": {
+        "source": "PubMed",
+        "term": "type 2 diabetes treatment",
+        "results": [
+          {
+            "title": "Exercise/Physical Activity in Individuals with Type 2 Diabetes: A Consensus Statement from the American College of Sports Medicine.",
+            "journal": "Med Sci Sports Exerc",
+            "date": "2022 Feb 1",
+            "pmid": "35029593",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35029593/"
+          },
+          {
+            "title": "Obesity and type 2 diabetes mellitus: connections in epidemiology, pathogenesis, and treatments.",
+            "journal": "Front Endocrinol (Lausanne)",
+            "date": "2023",
+            "pmid": "37152942",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37152942/"
+          },
+          {
+            "title": "European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors.",
+            "journal": "Eur J Endocrinol",
+            "date": "2023 Jul 20",
+            "pmid": "37318239",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37318239/"
+          }
+        ],
+        "total": 11405,
+        "error": null
+      }
+    },
+    "upper respiratory infection": {
+      "medline": {
+        "source": "MedlinePlus",
+        "term": "upper respiratory infection",
+        "results": [
+          {
+            "title": "Common Cold",
+            "url": "https://medlineplus.gov/commoncold.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Cold, Common",
+            "summary": "What is the common cold? The common cold is a mild infection of your upper respiratory tract (which includes your nose and throat). Colds are probably the most common illness. Adults have an average of 2-3 colds per year, and children have even more. Colds are more common in the winter and spring, but you can get them at any time. What causes the common cold? More than 200 different viruses can cause a cold, but rhinoviruses are the most common type. The viruses that cause colds are very contagious. They can spread from person to person through the air and close personal contact. You can also get infected when you touch something that has the virus on it and then touch your eyes, mouth, or nose. For example, you could get a cold after you shake hands with someone who has a cold or touch a doorknob that has the germs on it, and then touch your face. What are the symptoms of the common cold? The symptoms of a common cold usually include: Sneezing Stuffy nose (congestion) Runny nose Sore throat Coughing Headache The symptoms usually start a few days after you become infected with the virus. Some symptoms can last for 10-14 days. What are the treatments for the common cold? There is no cure for the common cold. But there are treatments that can make you feel better while you wait for the cold to go away on its own: Getting lots of rest. Drinking plenty of fluids. Using a clean humidifier or cool mist vaporizer. Gargling with warm salt water. Using saline nose drops or sprays. Taking over-the-counter pain or cold and cough medicines. But you need to be careful with certain medicines: Children and teens should not take aspirin. Some cold and cough medicines contain ingredients that are not recommended for children. Talk with your child's health care provider before giving your child any cold and cough medicines. Some cold and cough medicines contain pain relievers. If you also take a separate pain reliever with these medicines, you could be getting a dangerous amount of the pain reliever. Read the labels on the medicines and follow the instructions carefully. If you have questions, ask your provider or a pharmacist. Antibiotics will not help with a cold. Antibiotics help with bacterial infections, not with viral infections such as colds. Most people who have a cold will feel better after a week or two. However, some people who get a cold may develop other illnesses, such as bronchitis or pneumonia. This is more common in people with weakened immune systems, asthma, or other respiratory conditions. Contact your provider if you or your child have symptoms that concern you, such as: Trouble breathing or fast breathing Dehydration Fever that lasts longer than 4 days Symptoms that last more than 10 days without improvement Symptoms, such as fever or cough, that improve but then return or worsen Worsening of chronic medical conditions Can the common cold be prevented? There is no vaccine to protect against the common cold. But you may be able to reduce your risk of getting or spreading a cold by: Washing your hands often with soap and water for at least 20 seconds. Avoiding touching your face, nose, or mouth with unwashed hands. Avoiding close contact, such as kissing, shaking hands, and sharing cups and eating utensils, with others if you are sick or they are sick. Cleaning and disinfecting surfaces that you frequently touch. Covering coughs and sneezes with a tissue. Then throw away the tissue and wash your hands. Staying home when sick. Centers for Disease Control and Prevention"
+          },
+          {
+            "title": "Whooping Cough",
+            "url": "https://medlineplus.gov/whoopingcough.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Pertussis",
+            "summary": "What is whooping cough? Whooping cough, or pertussis, is a respiratory infection that can cause coughing fits. In serious cases, the coughing can become violent and rapid. You may cough so hard that you vomit. The name of the disease comes from the whooping noise you might make when you try to breathe in after coughing. Whooping cough is very contagious and can affect anyone. But it can be especially serious in babies who did not yet get the vaccine. About half of babies under age one who get whooping cough need care in the hospital. What causes whooping cough? Whooping cough is caused by a type of bacteria called Bordetella pertussis. It spreads from person to person. People who have pertussis usually spread it through coughing, sneezing, or breathing very close to someone. It can also sometimes be spread by touching an infected surface and then touching your nose or mouth. If you get pertussis, you are contagious for about 2 weeks after you start coughing. Antibiotics may shorten the time that you are contagious. What are the symptoms of whooping cough? The symptoms of pertussis usually start within 5 to 10 days after you are exposed. But sometimes you may not get symptoms until up to 3 weeks later. Whooping cough usually starts with cold-like symptoms. They may last for 1 to 2 weeks and can include: Runny nose Mild fever Mild, occasional cough The early symptoms in babies can be different. They may only cough a little bit, or they may not cough at all. Babies may have apnea, which means that there is a pause in breathing. They may start to turn blue. If this happens, get medical care for your baby right away. As whopping cough gets worse, the symptoms may include: Fits of many, rapid coughs followed by a high-pitched \"whoop\" sound Vomiting during or after coughing fits Exhaustion after coughing fits The coughing fits get worse and start happening more often, especially at night. You may have them for up to 10 weeks or more. Recovery from this can happen slowly. Your cough gets milder and happens less often. The coughing fits can come back if you have another respiratory infection, even months after you first got whooping cough. How is whooping cough diagnosed? Your health care provider may use many tools to diagnose whooping cough: A medical history, which includes asking about your symptoms A physical exam A lab test which involves taking a sample of mucus from the back of the throat through the nose. This may be done with a swab or syringe filled with saline. The sample is tested for the bacteria that causes whooping cough. Blood test Chest x-ray What are the treatments for whooping cough? The treatment for whooping cough is usually antibiotics. Early treatment is very important. It may make your infection less serious and can also help prevent spreading the disease to others. Treatment after you have been sick for 3 weeks or longer may not help. The bacteria are gone from your body by then, even though you usually still have symptoms. This is because the bacteria have already done damage to your body. Whooping cough can sometimes be very serious and require treatment in the hospital. Can whooping cough be prevented? Vaccines are the best way to prevent whooping cough. There are two vaccines in the United States that can help prevent whooping cough: DTaP and Tdap. These vaccines also provide protection against tetanus and diphtheria. Babies and other people at high risk serious disease should be kept away from people who have whooping cough. Sometimes health care providers give antibiotics to family members of people who have had whooping cough or people who have been exposed to it. The antibiotics may prevent them from getting the disease. You may also help prevent the spread of whooping cough (and other respiratory diseases) by: Washing your hands often with soap and water. You can use an alcohol-based hand rub if soap and water are not available. Avoiding touching your face with unwashed hands Cleaning and disinfecting surfaces that you frequently touch, including toys Covering coughs and sneezes with a tissue or upper shirt sleeve, not hands Staying home when sick Avoiding close contact with people who are sick Centers for Disease Control and Prevention"
+          },
+          {
+            "title": "Throat Disorders",
+            "url": "https://medlineplus.gov/throatdisorders.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Pharyngeal disorders",
+            "summary": "Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx. The technical name for your throat is the pharynx. Throat problems are common. You've probably had a sore throat. The cause is usually a viral infection, but other causes include allergies, infection with strep bacteria or the leaking of stomach acids back up into the esophagus, called GERD. Other problems that affect the throat include: Tonsillitis - inflammation of the tonsils Cancer Croup - inflammation, usually in small children, which causes a barking cough Laryngitis - swelling of the voice box, which can cause a hoarse voice or loss of voice Most throat problems are minor and go away on their own. Treatments, when needed, depend on the problem."
+          }
+        ],
+        "total": 4,
+        "error": null
+      },
+      "pubmed": {
+        "source": "PubMed",
+        "term": "upper respiratory infection treatment",
+        "results": [
+          {
+            "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline.",
+            "journal": "Am J Respir Crit Care Med",
+            "date": "2026 Jan 1",
+            "pmid": "40679934",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40679934/"
+          },
+          {
+            "title": "Severe respiratory syncytial virus infection in children: burden, management, and emerging therapies.",
+            "journal": "Lancet",
+            "date": "2024 Sep 21",
+            "pmid": "39265587",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39265587/"
+          },
+          {
+            "title": "Respiratory syncytial virus infections in adults: a narrative review.",
+            "journal": "Lancet Respir Med",
+            "date": "2024 Oct",
+            "pmid": "39265602",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39265602/"
+          }
+        ],
+        "total": 17373,
+        "error": null
+      }
+    },
+    "costochondritis": {
+      "medline": {
+        "source": "MedlinePlus",
+        "term": "costochondritis",
+        "results": [
+          {
+            "title": "Cartilage Disorders",
+            "url": "https://medlineplus.gov/cartilagedisorders.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Polychondritis",
+            "summary": "Cartilage is the tough but flexible tissue that covers the ends of your bones at a joint. It also gives shape and support to other parts of your body, such as your ears, nose and windpipe. Healthy cartilage helps you move by allowing your bones to glide over each other. It also protects bones by preventing them from rubbing against each other. Injured, inflamed, or damaged cartilage can cause symptoms such as pain and limited movement. It can also lead to joint damage and deformity. Causes of cartilage problems include: Tears and injuries, such as sports injuries Genetic factors Other disorders, such as some types of arthritis Osteoarthritis results from breakdown of cartilage. NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases"
+          },
+          {
+            "title": "Chest Pain",
+            "url": "https://medlineplus.gov/chestpain.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Pain, Chest",
+            "summary": "Having a pain in your chest can be scary. It does not always mean that you are having a heart attack. There can be many other causes, including: Other heart problems, such as angina Panic attacks Digestive problems, such as heartburn or esophagus disorders Sore muscles Lung diseases, such as pneumonia, pleurisy, or pulmonary embolism Costochondritis - an inflammation of joints in your chest Some of these problems can be serious. Get immediate medical care if you have chest pain that does not go away, crushing pain or pressure in the chest, or chest pain along with nausea, sweating, dizziness or shortness of breath. Treatment depends on the cause of the pain."
+          },
+          {
+            "title": "Chest Injuries and Disorders",
+            "url": "https://medlineplus.gov/chestinjuriesanddisorders.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Thoracic Injuries",
+            "summary": "What is the chest? The chest is the part of your body between your neck and your abdomen (belly). The medical term for your chest is thorax. Your chest holds many important structures for breathing, digestion, blood circulation, and other important body functions. These structures include your: Ribs and breastbone Esophagus, the tube between your mouth and stomach Trachea, your windpipe Bronchi, the tubes that carry air from your windpipe to your lungs Lungs Pleura, a thin layer of tissue that covers the lungs and lines the inside wall of the chest space Heart and large blood vessels Thymus, a gland that's part of your immune system Nerves What are chest injuries and disorders? Chest injuries and disorders are problems that affect any of the organs or structures located in your chest. There are many types of chest injuries and disorders, for example: Broken ribs Esophagus disorders Swallowing disorders, also called dysphagia Tracheal disorders Bronchial disorders Lung diseases and collapsed lung Pleural disorders Heart diseases Mediastinal diseases, which are tumors, inflammation, and other problems with the structures in the mediastinum, which is the space between your lungs, breastbone, and spine Thoracic aortic aneurysm Thoracic outlet syndrome Chest injuries may happen from the force of car accidents, falls, or sports injuries. Or the chest may be pierced by a bullet or sharp object. Because your chest holds so many important structures, certain chest injuries may be life-threatening. How are chest injuries and disorders diagnosed? Diagnosis of chest injuries or disorders depends on the type of symptoms you're having and whether you've had a chest injury. Injuries are usually obvious, but in most cases, you'll need tests to know how serious an injury is. There are many types of tests for diagnosing different types of chest injuries and disorders, for example: Diagnostic imaging tests Heart tests Lung function tests Bronchoscopy Pleural fluid analysis Dysphagia tests Biopsy Treatments will depend on the type of chest injury or disorder you have."
+          }
+        ],
+        "total": 3,
+        "error": null
+      },
+      "pubmed": {
+        "source": "PubMed",
+        "term": "costochondritis treatment",
+        "results": [
+          {
+            "title": "Aspergillus flavus costochondritis following coronary artery bypass grafting: a case report and a brief review of literature.",
+            "journal": "Asian Cardiovasc Thorac Ann",
+            "date": "2021 Nov",
+            "pmid": "33444067",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33444067/"
+          },
+          {
+            "title": "ACR Appropriateness Criteria® Nontraumatic Chest Wall Pain.",
+            "journal": "J Am Coll Radiol",
+            "date": "2021 Nov",
+            "pmid": "34794596",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34794596/"
+          },
+          {
+            "title": "The Myofascial Continuum: Anatomical Insights Into Noncardiac Chest Pain.",
+            "journal": "Clin Anat",
+            "date": "2026 Jan",
+            "pmid": "40607636",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40607636/"
+          }
+        ],
+        "total": 4,
+        "error": null
+      }
+    },
+    "migraine": {
+      "medline": {
+        "source": "MedlinePlus",
+        "term": "migraine",
+        "results": [
+          {
+            "title": "Migraine",
+            "url": "https://medlineplus.gov/migraine.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Vascular Headache",
+            "summary": "What are migraines? Migraines are a recurring type of headache. They cause moderate to severe pain that is throbbing or pulsing. The pain is often on one side of your head. You may also have other symptoms, such as nausea and weakness. You may be sensitive to light and sound. What causes migraines? Researchers believe that migraine has a genetic cause. There are also a number of factors that can trigger a migraine. These factors vary from person to person, and they include: Stress Anxiety Hormonal changes in women Bright or flashing lights Loud noises Strong smells Medicines Too much or not enough sleep Sudden changes in weather or environment Overexertion (too much physical activity) Tobacco Caffeine or caffeine withdrawal Skipped meals Medication overuse (taking medicine for migraines too often) Some people have found that certain foods or ingredients can trigger headaches, especially when they are combined with other triggers. These foods and ingredients include: Alcohol Chocolate Aged cheeses Monosodium glutamate (MSG) Some fruits and nuts Fermented or pickled goods Yeast Cured or processed meats Who is at risk for migraines? About 12% of Americans get migraines. They can affect anyone, but you are more likely to have them if you: Are a woman. Women are three times more likely than men to get migraines. Have a family history of migraines. Most people with migraines have family members who have migraines. Have other medical conditions, such as depression, anxiety, bipolar disorder, sleep disorders, and epilepsy. What are the symptoms of migraines? There are four different phases of migraines. You may not always go through every phase each time you have a migraine.: Prodome. This phase starts up to 24 hours before you get the migraine. You have early signs and symptoms, such as food cravings, unexplained mood changes, uncontrollable yawning, fluid retention, and increased urination. Aura. If you have this phase, you might see flashing or bright lights or zig-zag lines. You may have muscle weakness or feel like you are being touched or grabbed. An aura can happen just before or during a migraine. Headache. A migraine usually starts gradually and then becomes more severe. It typically causes throbbing or pulsing pain, which is often on one side of your head. But sometimes you can have a migraine without a headache. Other migraine symptoms may include Increased sensitivity to light, noise, and odors Nausea and vomiting Worsened pain when you move, cough, or sneeze Postdrome (following the headache). You may feel exhausted, weak, and confused after a migraine. This can last up to a day. Migraines are more common in the morning; people often wake up with them. Some people have migraines at predictable times, such as before menstruation or on weekends following a stressful week of work. How are migraines diagnosed? To make a diagnosis, your health care provider will: Take your medical history Ask about your symptoms Do a physical and neurological exam An important part of diagnosing migraines is to rule out other medical conditions which could be causing the symptoms. So you may also have blood tests, an MRI or CT scan, or other tests. How are migraines treated? There is no cure for migraines. Treatment focuses on relieving symptoms and preventing additional attacks. There are different types of medicines to relieve symptoms. They include triptan drugs, ergotamine drugs, and pain relievers. The sooner you take the medicine, the more effective it is. There are also other things you can do to feel better: Resting with your eyes closed in a quiet, darkened room Placing a cool cloth or ice pack on your forehead Drinking fluids There are some lifestyle changes you can make to prevent migraines: Stress management strategies, such as exercise, relaxation techniques, and biofeedback, may reduce the number and severity of migraines. Biofeedback uses electronic devices to teach you to control certain body functions, such as your heartbeat, blood pressure, and muscle tension. Make a log of what seems to trigger your migraines. You can learn what you need to avoid, such as certain foods and medicines. It also help you figure out what you should do, such as establishing a consistent sleep schedule and eating regular meals. Hormone therapy may help some women whose migraines seem to be linked to their menstrual cycle If you have obesity, losing weight may also be helpful If you have frequent or severe migraines, you may need to take medicines to prevent further attacks. Talk with your health care provider about which drug would be right for you. Certain natural treatments, such as riboflavin (vitamin B2) and coenzyme Q10, may help prevent migraines. If your magnesium level is low, you can try taking magnesium. There is also an herb, butterbur, which some people take to prevent migraines. But butterbur may not be safe for long-term use. Always check with your health care provider before taking any supplements. NIH: National Institute of Neurological Disorders and Stroke"
+          },
+          {
+            "title": "Headache",
+            "url": "https://medlineplus.gov/headache.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Vascular Headache",
+            "summary": "Almost everyone has had a headache. Headache is the most common form of pain. It's a major reason people miss days at work or school or visit the doctor. The most common type of headache is a tension headache. Tension headaches are due to tight muscles in your shoulders, neck, scalp and jaw. They are often related to stress, depression or anxiety. You are more likely to get tension headaches if you work too much, don't get enough sleep, miss meals, or use alcohol. Other common types of headaches include migraines, cluster headaches, and sinus headaches. Most people can feel much better by making lifestyle changes, learning ways to relax and taking pain relievers. Not all headaches require a doctor's attention. But sometimes headaches warn of a more serious disorder. Let your health care provider know if you have sudden, severe headaches. Get medical help right away if you have a headache after a blow to your head, or if you have a headache along with a stiff neck, fever, confusion, loss of consciousness, or pain in the eye or ear. NIH: National Institute of Neurological Disorders and Stroke"
+          },
+          {
+            "title": "Caffeine",
+            "url": "https://medlineplus.gov/caffeine.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Energy Drinks",
+            "summary": "What is caffeine? Caffeine is a bitter substance that occurs naturally in more than 60 plants including: Coffee beans Tea leaves Kola nuts, which are used to flavor soft drink colas Cacao pods, which are used to make chocolate products There is also synthetic (man-made) caffeine, which is added to some medicines, foods, and drinks. For example, some pain relievers, cold medicines, and over-the-counter medicines for alertness contain synthetic caffeine. So do energy drinks and \"energy-boosting\" gums and snacks. Most people consume caffeine from drinks. The amount of caffeine in different drinks can vary a lot, but it is generally: An 8-ounce cup of coffee: 95-200 mg A 12-ounce can of cola: 35-45 mg An 8-ounce energy drink: 70-100 mg An 8-ounce cup of tea: 14-60 mg What are caffeine's effects on the body? Caffeine has many effects on your body's metabolism. It: Stimulates your central nervous system, which can make you feel more awake and give you a boost of energy Is a diuretic, meaning that it helps your body get rid of extra salt and water by urinating more Increases the release of acid in your stomach, sometimes leading to an upset stomach or heartburn May interfere with the absorption of calcium in the body Increases your blood pressure Within one hour of eating or drinking caffeine, it reaches its peak level in your blood. You may continue to feel the effects of caffeine for four to six hours. What are the side effects from too much caffeine? For most people, it is not harmful to consume up to 400mg of caffeine a day. If you do eat or drink too much caffeine, it can cause health problems, such as: Restlessness and shakiness Insomnia Headaches Dizziness Fast heart rate Dehydration Anxiety Dependency, so you need to take more of it to get the same results Some people are more sensitive to the effects of caffeine than others. What are energy drinks, and why can they be a problem? Energy drinks are beverages that have added caffeine. The amount of caffeine in energy drinks can vary widely, and sometimes the labels on the drinks do not give you the actual amount of caffeine in them. Energy drinks may also contain sugars, vitamins, herbs, and supplements. Companies that make energy drinks claim that the drinks can increase alertness and improve physical and mental performance. This has helped make the drinks popular with American teens and young adults. There's limited data showing that energy drinks might temporarily improve alertness and physical endurance. There is not enough evidence to show that they enhance strength or power. But what we do know is that energy drinks can be dangerous because they have large amounts of caffeine. And since they have lots of sugar, they can contribute to weight gain and worsen diabetes. Sometimes young people mix their energy drinks with alcohol. It is dangerous to combine alcohol and caffeine. Caffeine can interfere with your ability to recognize how drunk you are, which can lead you to drink more. This also makes you more likely to make bad decisions. Who should avoid or limit caffeine? You should check with your health care provider about whether you should limit or avoid caffeine if you: Are pregnant, since caffeine passes through the placenta to your baby. Are breastfeeding, since a small amount of caffeine that you consume is passed along to your baby. Have sleep disorders, including insomnia. Have migraines or other chronic headaches. Have anxiety. Have GERD or ulcers. Have arrhythmia (a problem with the rate or rhythm of your heartbeat). Have high blood pressure. Take certain medicines or supplements, including stimulants, certain antibiotics, asthma medicines, and heart medicines. Check with your health care provider about whether there might be interactions between caffeine and any medicines and supplements that you take. Are a child or teen. Neither should have as much caffeine as adults. Children can be especially sensitive to the effects of caffeine. What is caffeine withdrawal? If you have been consuming caffeine on a regular basis and then suddenly stop, you may have caffeine withdrawal. Symptoms can include: Headaches Drowsiness Irritability Nausea Trouble concentrating These symptoms usually go away after a couple of days."
+          }
+        ],
+        "total": 20,
+        "error": null
+      },
+      "pubmed": {
+        "source": "PubMed",
+        "term": "migraine treatment",
+        "results": [
+          {
+            "title": "Migraine review for general practice.",
+            "journal": "Aten Primaria",
+            "date": "2022 Feb",
+            "pmid": "34798397",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34798397/"
+          },
+          {
+            "title": "Evidence-based guidelines for the pharmacological treatment of migraine, summary version.",
+            "journal": "Cephalalgia",
+            "date": "2025 Apr",
+            "pmid": "40277321",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40277321/"
+          },
+          {
+            "title": "CGRP physiology, pharmacology, and therapeutic targets: migraine and beyond.",
+            "journal": "Physiol Rev",
+            "date": "2023 Apr 1",
+            "pmid": "36454715",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36454715/"
+          }
+        ],
+        "total": 2175,
+        "error": null
+      }
+    },
+    "pcos": {
+      "medline": {
+        "source": "MedlinePlus",
+        "term": "pcos",
+        "results": [
+          {
+            "title": "Polycystic Ovary Syndrome",
+            "url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Stein-Leventhal Syndrome",
+            "summary": "What is polycystic ovary syndrome ( PCOS)? Polycystic ovary syndrome ( PCOS) is the name for set of symptoms that are related to an imbalance of hormones. PCOS affects the ovaries, as well as many other parts of the body. People with PCOS usually have at least two of these problems: Not ovulating. Normally, your ovaries make the egg that is released each month as part of a healthy menstrual cycle. This is called ovulation. But with PCOS, the egg may not develop as it should, or it may not be released during ovulation. Your periods may be irregular, or you may not have them at all. High levels of androgens. Androgens are hormones that are important for normal male sexual development. Women normally make smaller amounts of androgens. Having higher levels of androgens can cause you to have extra body or facial hair (called hirsutism). Cysts in one or both ovaries. Cysts are growths that are small, fluid-filled sacs. What causes polycystic ovary syndrome ( PCOS)? The exact cause of PCOS in unknown. Research has shown that different factors may play a role, including: Genetics. PCOS tends to run in families. Imbalances in androgen levels. Insulin resistance. This is a condition in which your body can't use insulin properly. Insulin is a hormone that helps move blood glucose (sugar) into your cells to give them energy. Insulin resistance can lead to high blood glucose levels. What are the symptoms of polycystic ovary syndrome ( PCOS)? PCOS often develops as young as age 11 or 12, around the time of your first period. But you can develop it later. The symptoms can vary from person to person. Some people have few or even no symptoms. They may not realize they have PCOS until they have trouble getting pregnant. Other people may have more severe symptoms. The symptoms of PCOS may include: Irregular or missed menstrual periods. Too much hair on the face, chest, stomach, or thighs. Obesity, weight gain, or trouble losing weight. Severe acne which may be hard to treat. Oily skin. Patches of thickened dark skin (called acanthosis nigricans). Infertility. PCOS is one of the most common causes of infertility. But many women with PCOS can still get pregnant. What other health problems are linked to polycystic ovary syndrome ( PCOS)? PCOS is linked to many other health problems, including: Insulin resistance, which can lead to prediabetes and type 2 diabetes. Heart disease. Having PCOS increases your risk, and this risk goes up as you age. High blood pressure. High LDL (\"bad\") cholesterol and low HDL (\"good\") cholesterol. This increases your risk of heart disease. Sleep apnea, a disorder that causes you to repeatedly stop breathing during sleep. Depression and anxiety. Although there are links between PCOS and these conditions, researchers do not know whether: PCOS causes some of these problems Some of these problems cause PCOS, or There are other conditions that cause both PCOS and these other health problems Not everyone who has PCOS will have all these problems. However, you and your health care provider may want to monitor your health for signs of them, so they can be treated early. How is polycystic ovary syndrome ( PCOS) diagnosed? There is no specific test for PCOS. To find out if you have PCOS, your provider: Will do a physical exam, which will include looking for the physical signs of PCOS. Will ask about your medical history and family health history. May do a pelvic exam to check for signs of extra male hormones and to see if your ovaries are enlarged or swollen. May order a pelvic ultrasound to look for cysts on your ovaries and check the thickness of your endometrium (the lining of your uterus, or womb). May order blood tests, including tests to check your hormone levels. What are the treatments for polycystic ovary syndrome ( PCOS)? There is no cure for PCOS, but treatments can help you manage your symptoms. The treatments may include: Lifestyle changes, which can help reduce many symptoms. They can also lower your risk for or help manage related health problems. These changes include: Maintaining a healthy weight Getting regular physical activity Eating healthy foods Medicines: Hormonal birth control, such as pills, shots, and IUDs, can make your period more regular. They may also help remove acne and extra facial and body hair. But you would only use them if you don't want to get pregnant. Anti-androgen medicines, which block the effect of androgens. This can help reduce hair loss on your head, the growth of facial and body hair, and acne. Providers do use them to help with these symptoms, but anti-androgen medicines are not approved by the U.S. Food and Drug Administration (FDA) to treat PCOS. These medicines can cause problems during pregnancy. Your provider may have you take them with birth control (to prevent pregnancy). Insulin-sensitizing medicines, which are medicines that are used to treat type 2 diabetes. They improve insulin resistance and keep your blood glucose levels steady. They may also lower your androgen levels. They are not approved by the FDA to treat PCOS. But they may help with your symptoms. Medicines for acne. These medicines come in pills, creams, or gels. Treatments for hair removal, such as facial hair removal creams, laser hair removal, and electrolysis. Fertility treatments if you are having trouble getting pregnant. They include medicines and procedures such as in vitro fertilization (IVF)."
+          },
+          {
+            "title": "Diabetes",
+            "url": "https://medlineplus.gov/diabetes.html",
+            "organization": "National Library of Medicine",
+            "also_called": "DM",
+            "summary": "What is diabetes? Diabetes, also known as diabetes mellitus, is a disease in which your blood glucose, or blood sugar, levels are too high. Glucose is your body's main source of energy. Your body can make glucose, but it also comes from the food you eat. Insulin is a hormone made by your pancreas. Insulin helps move glucose from your bloodstream into your cells, where it can be used for energy. If you have diabetes, your body can't make insulin, can't use insulin as well as it should, or both. Too much glucose stays in your blood and doesn't reach your cells. This can cause glucose levels to get too high. Over time, high blood glucose levels can lead to serious health conditions. But you can take steps to manage your diabetes and try to prevent these health problems. What are the types of diabetes? There are different types of diabetes: Type 1 diabetes. If you have type 1 diabetes, your body makes little or no insulin. It happens when your immune system attacks and destroys the cells that produce insulin. Type 2 diabetes. This is the most common form of diabetes. If you have type 2 diabetes, your body may still be able to make insulin, but your cells don't respond well to insulin. They can't easily take up enough glucose from your blood. Gestational diabetes. This is a form of diabetes that develops during pregnancy. It happens when your body can't make the extra insulin it needs during pregnancy. What causes diabetes? The different types of diabetes have different causes: Researchers think type 1 diabetes is caused by genes and factors in the environment that might trigger the disease. Type 2 diabetes is caused by several factors, including lifestyle factors and genes. The lifestyle factors include not being physically active and being overweight or having obesity. Researchers think gestational diabetes is caused by the hormonal changes of pregnancy along with genetic and lifestyle factors. Who is more likely to develop diabetes? The different types of diabetes have different risk factors: You can develop type 1 diabetes at any age, but it most often starts in childhood. Having a parent or sibling with type 1 diabetes may increase your chance of developing it. You are at higher risk of developing type 2 diabetes if you: Are overweight or have obesity. Are over age 35. Children, teenagers, and younger adults can get diabetes, but it is more common in middle-aged and older adults. Have a family history of diabetes. Have prediabetes. This means that your blood glucose is higher than normal, but it's not high enough to be called diabetes. Had gestational diabetes. Have given birth to a baby weighing 9 pounds or more. Are African American, American Indian, Asian American, Hispanic/Latino, or Pacific Islander. Are not physically active. Have certain other health conditions, such as high blood pressure or polycystic ovary syndrome ( PCOS). You are at higher risk of developing gestational diabetes if you: Are overweight or have obesity. Have a family history of diabetes. Had gestational diabetes in a previous pregnancy. Have given birth to a baby weighing 9 pounds or more. Have polycystic ovary syndrome ( PCOS). Are African American, Hispanic/Latino, American Indian, Alaska Native, Native Hawaiian, or Pacific Islander. What are the symptoms of diabetes? The symptoms of diabetes may include: Feeling very thirsty Feeling very hungry Urinating (peeing) more often, including at night Fatigue Blurry vision Numbness or tingling in the feet or hands Sores that do not heal Losing weight without trying But it's important to know that your symptoms may vary, depending on which type you have: The symptoms of type 1 diabetes usually come on quickly and can be severe. With type 2 diabetes, the symptoms often develop slowly, over several years. The symptoms can be so mild that you might not even notice them. Gestational diabetes often has no symptoms. If you do have symptoms, they may be mild. If you are pregnant, you will usually be screened for this condition between 24 and 28 weeks of pregnancy. How is diabetes diagnosed? To find out if you have diabetes, your health care provider will use one or more glucose blood tests. There are several types, including the A1C test. What are the treatments for diabetes? Treatment for diabetes involves managing your blood glucose levels: If you have type 1 diabetes, you will need to take daily doses of insulin, either by injection or through a special pump. Some people also need to take another type of diabetes medicine that works with insulin. If you have type 2 diabetes, you may be able to manage or even reverse it by making lifestyle changes. These include eating a healthy diet, staying at healthy weight, and getting regular physical activity. Some people also need to take diabetes medicines to manage their diabetes. If you have gestational diabetes, you may be able to lower your glucose levels by eating a healthy diet and getting regular exercise. But be sure to talk to your provider about your treatment options. Gestational diabetes usually goes away after you give birth. But you will have a higher risk of developing type 2 diabetes later. Checking your blood glucose levels is also an important part of managing your diabetes. Ask your provider about the best way to check your blood glucose level and how often you should check it. Can diabetes be prevented? Type 1 diabetes can't be prevented. You may be able to delay or prevent type 2 diabetes through the same lifestyle changes that are used to manage diabetes (eating a healthy diet, staying at a healthy weight, and getting regular physical activity). These lifestyle changes may also help prevent gestational diabetes. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+          },
+          {
+            "title": "Female Infertility",
+            "url": "https://medlineplus.gov/femaleinfertility.html",
+            "organization": "National Library of Medicine",
+            "also_called": "Infertility, Female",
+            "summary": "Infertility means not being able to get pregnant after at least one year of trying (or 6 months if the woman is over age 35). If a woman keeps having miscarriages, it is also called infertility. Female infertility can result from age, physical problems, hormone problems, and lifestyle or environmental factors. Most cases of infertility in women result from problems with producing eggs. In primary ovarian insufficiency, the ovaries stop functioning before natural menopause. In polycystic ovary syndrome ( PCOS), the ovaries may not release an egg regularly or they may not release a healthy egg. About a third of the time, infertility is because of a problem with the woman. One third of the time, it is a problem with the man. Sometimes no cause can be found. If you think you might be infertile, see your doctor. There are tests that may tell if you have fertility problems. When it is possible to find the cause, treatments may include medicines, surgery, or assisted reproductive technologies. Happily, many couples treated for infertility are able to have babies. Dept. of Health and Human Services Office on Women's Health"
+          }
+        ],
+        "total": 15,
+        "error": null
+      },
+      "pubmed": {
+        "source": "PubMed",
+        "term": "pcos treatment",
+        "results": [
+          {
+            "title": "The latest reports and treatment methods on polycystic ovary syndrome.",
+            "journal": "Ann Med",
+            "date": "2024 Dec",
+            "pmid": "38965663",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38965663/"
+          },
+          {
+            "title": "A brief insight into the etiology, genetics, and immunology of polycystic ovarian syndrome (PCOS).",
+            "journal": "J Assist Reprod Genet",
+            "date": "2022 Nov",
+            "pmid": "36190593",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36190593/"
+          },
+          {
+            "title": "The Role of Lifestyle Interventions in PCOS Management: A Systematic Review.",
+            "journal": "Nutrients",
+            "date": "2025 Jan 16",
+            "pmid": "39861440",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39861440/"
+          }
+        ],
+        "total": 1234,
+        "error": null
+      }
+    }
+  }
+}

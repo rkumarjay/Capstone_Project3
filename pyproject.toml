@@ -1,0 +1,44 @@
+[project]
+name = "carecompass"
+version = "1.0.0"
+description = "CareCompass - an Agentic Healthcare Assistant for medical task automation (LangGraph + RAG + Claude)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2",
+    "python-dotenv>=1.0",
+    # agent stack
+    "langchain>=0.3.0",
+    "langchain-classic>=1.0; python_version>='3.10'",
+    "langchain-core>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-anthropic>=0.3.0",
+    "langgraph>=0.2",
+    # retrieval - local embeddings, so no second API key is needed
+    "langchain-huggingface>=0.1.2",
+    "sentence-transformers>=3.0",
+    "faiss-cpu>=1.8",
+    # ingestion of the supplied dataset
+    "pypdf>=4.0",
+    "openpyxl>=3.1",
+    # MedlinePlus / PubMed E-utilities return XML
+    "xmltodict>=0.13",
+    "requests>=2.31",
+    # UI
+    "streamlit>=1.36",
+    "altair>=5.0",
+    "tabulate>=0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/carecompass"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
