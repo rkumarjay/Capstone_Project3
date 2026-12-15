@@ -396,6 +396,16 @@ def get_doctor(doctor_id: str, db_path: Path | None = None) -> dict | None:
 
 # --------------------------------------------------------------------- slots
 
+def clock() -> datetime:
+    """The current local time: the one place the calendar logic reads the clock.
+
+    Kept as a seam so tests can pin "now" to their fixed calendar. Reading
+    `datetime.now()` directly made the suite a time bomb - it passed while the
+    pinned calendar was in the future and failed once the real date overtook it.
+    """
+    return datetime.now()
+
+
 def find_slots(specialty: str | None = None, *, doctor_id: str | None = None,
                on_or_after: str | None = None, limit: int = 10,
                db_path: Path | None = None) -> list[dict]:
@@ -406,14 +416,14 @@ def find_slots(specialty: str | None = None, *, doctor_id: str | None = None,
     """
     # A slot earlier today has already passed. Offering it is the calendar
     # equivalent of inventing one - the caller cannot attend it.
-    now = datetime.now()
+    now = clock()
     query = (
         "SELECT s.*, d.name AS doctor_name, d.specialty, d.clinic FROM slots s"
         " JOIN doctors d ON d.doctor_id = s.doctor_id"
         " WHERE s.status = 'available' AND s.slot_date >= ?"
         " AND (s.slot_date > ? OR s.slot_time >= ?)"
     )
-    params: list = [on_or_after or date.today().isoformat(),
+    params: list = [on_or_after or now.date().isoformat(),
                     now.date().isoformat(), now.strftime("%H:%M")]
     if specialty:
         query += " AND LOWER(d.specialty) = ?"

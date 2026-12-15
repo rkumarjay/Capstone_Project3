@@ -38,7 +38,6 @@ import logging
 import operator
 import time
 import uuid
-from datetime import date
 from pathlib import Path
 from typing import Annotated, TypedDict
 
@@ -370,7 +369,7 @@ class CareCompassAgent:
         context = ToolContext(
             db_path=self.db_path, llm=self.llm, kb=self._kb,
             patient_memory=self.patient_memory, run_id=run_id, user_id=user_id,
-            request=request, today=date.today().isoformat(),
+            request=request, today=db.clock().date().isoformat(),
         )
 
         final: AssistantState = self.graph.invoke(

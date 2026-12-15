@@ -61,7 +61,7 @@ def test_cancelling_returns_the_slot_to_the_pool(db_path, ramesh):
 
 def test_slots_already_past_today_are_not_offered(db_path):
     """A slot earlier today cannot be attended, so it must not be discoverable."""
-    today = date.today()
+    today = db.clock().date()  # pinned by conftest; "now" is 07:00 on this day
     with db.connect(db_path) as conn:
         conn.execute(
             "INSERT INTO slots (slot_id, doctor_id, slot_date, slot_time, status)"

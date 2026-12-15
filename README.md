@@ -75,7 +75,7 @@ cp .env.example .env                 # then set ANTHROPIC_API_KEY=sk-ant-...
 **Without an API key everything still runs.** Plans are built from intent
 keywords, summaries are assembled directly from the stored record, and search
 still works — MedlinePlus and PubMed need no credential either. Every tab
-works, the demo works, and all 86 tests pass unchanged. Only the QAEvalChain
+works, the demo works, and all 88 tests pass unchanged. Only the QAEvalChain
 sections of the evaluation need a key.
 
 > **A Claude.ai subscription does not include API access.** Create a key at
@@ -92,7 +92,7 @@ sections of the evaluation need a key.
 .venv/bin/python scripts/run_eval.py --quick         # every section, 2 cases each
 .venv/bin/python scripts/run_eval.py --negative-control   # everything (needs a key)
 .venv/bin/python scripts/refresh_fixtures.py         # re-capture the offline search snapshot
-.venv/bin/python -m pytest                           # 86 tests, no key and no network needed
+.venv/bin/python -m pytest                           # 88 tests, no key and no network needed
 ```
 
 Add `--no-embeddings` to any script to skip the sentence-transformers download
@@ -560,7 +560,7 @@ scripts/seed_db.py            build the database
 scripts/demo.py               the brief's scenario and six more
 scripts/run_eval.py           write reports/evaluation.md
 scripts/refresh_fixtures.py   re-capture the offline search snapshot
-tests/                        86 tests, all offline
+tests/                        88 tests, all offline
 ```
 
 ## Stack

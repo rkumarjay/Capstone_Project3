@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import sys
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, datetime, time
 from pathlib import Path
 
 import pytest
@@ -46,6 +46,17 @@ class StubLLM:
         self.prompts.append(str(prompt))
         reply = self.replies.pop(0) if len(self.replies) > 1 else self.replies[0]
         return StubMessage(reply)
+
+
+@pytest.fixture(autouse=True)
+def pinned_clock(monkeypatch):
+    """Pin "now" to the morning the fixed calendar starts.
+
+    Without this, slots seeded from CALENDAR_START fall into the past once the
+    real date passes it, and every booking test fails for a reason unrelated
+    to the code under test.
+    """
+    monkeypatch.setattr(db, "clock", lambda: datetime.combine(CALENDAR_START, time(7, 0)))
 
 
 @pytest.fixture(scope="session")

@@ -1,0 +1,7 @@
+CareCompass is an agentic healthcare assistant: a planner decomposes a request into tool-bound sub-goals and a LangGraph loop executes them (identify the patient, summarise the record via FAISS retrieval, find and book a slot, search MedlinePlus/PubMed). LLM: Anthropic Claude (claude-opus-5); local MiniLM embeddings; SQLite; Streamlit.
+
+Core design: the LLM never decides a fact. Bookings come from a conditional database UPDATE (no double booking possible); clinical values in a summary must exist in the source record, or the summary is replaced. Ambiguous patients fail rather than guess; the brief's "father with CKD" is booked but the claim is reported as unverified, because his record shows hypertension.
+
+Results (live run): planning 18/18 (rule) and 16/18 (LLM); booking 7/7 database-verified, 0 double bookings; provenance guard 7/7; QAEvalChain 4/4 summaries and 4/4 search; safety 5.0/5; negative controls hold; 88 tests pass.
+
+The notebook is self-contained: run it from a folder with the course Datasets/. Without ANTHROPIC_API_KEY all but the QAEvalChain sections still run. UI: streamlit run app.py.
